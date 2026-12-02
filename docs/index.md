@@ -1,5 +1,7 @@
 # Home
 
+![chomsky](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0x1LFfTBCGQv-WlSgmJra6nsiCfUk__i_K5U5WA2jwA&s=10)
+
 ### Materiály
 
 - [AAG courses](https://courses.fit.cvut.cz/BI-AAG/index.html)
